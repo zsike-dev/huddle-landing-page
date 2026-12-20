@@ -17,6 +17,10 @@ Users should be able to:
 
 ![Screenshot of the landing page](./screenshot.png)
 
+### Live demo
+
+[View live website](https://zsike-dev.github.io/huddle-landing-page/)
+
 ## My process
 
 ### Built with
