@@ -1,7 +1,9 @@
 # Frontend Mentor - Huddle landing page
 
-This is my solution to the Huddle landing page with
-single introductory section challenge on Frontend Mentor.
+This is my solution to the [Huddle landing page with single introductory section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0).
+
+Design and original assets provided by Frontend Mentor.
+HTML and CSS implementation by Várdai Erzsébet.
 
 ## Overview
 
